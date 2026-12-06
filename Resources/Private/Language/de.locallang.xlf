@@ -1,423 +1,332 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-03-12T08:01:36Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang.xlf" product-name="usertools">
+		<header/>
 		<body>
-
-			<!-- edit profile (user settings) -->
+			<trans-unit id="editProfile.form.title">
+				<source>Personal settings</source>
+				<target state="translated">Persönliche Einstellungen</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.name">
+				<source>Name</source>
+				<target state="translated">Name</target>
+			</trans-unit>
 			<trans-unit id="editProfile.form.phoneNumber">
 				<source>Phone number</source>
-				<target state="tanslated">Telefonnummer</target>
+				<target state="translated">Telefonnummer</target>
 			</trans-unit>
-			<trans-unit id="editProfile.form.allowDisplayPhone">
-				<source>I allow my phone number to be displayed in the internal area.</source>
-				<target state="tanslated">Ich erlaube, dass meine Telefonnummer im interen Bereich angezeigt wird.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.allowDisplayEmail">
-				<source>I allow my email address to be displayed in the internal area.</source>
-				<target state="tanslated">Ich erlaube, dass meine E-Mail-Adresse im interen Bereich angezeigt wird.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.allowDisplayImagePublic">
-				<source>I allow my image to be displayed in the public area.</source>
-				<target state="tanslated">Ich erlaube, dass mein Bild im öffentlichen Bereich angezeigt wird.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.allowDisplayImageInternal">
-				<source>I allow my image to be displayed in the internal area.</source>
-				<target state="tanslated">Ich erlaube, dass mein Bild im interen Bereich angezeigt wird.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.submit">
-				<source>Save</source>
-				<target state="tanslated">Speichern</target>
+			<trans-unit id="editProfile.form.portrait">
+				<source>Image</source>
+				<target state="translated">Bild</target>
 			</trans-unit>
 			<trans-unit id="editProfile.form.noneUserImage">
 				<source>No image selected.</source>
-				<target state="tanslated">Kein Bild ausgewählt.</target>
+				<target state="translated">Kein Bild ausgewählt.</target>
 			</trans-unit>
 			<trans-unit id="editProfile.form.deletePortrait">
-				<source>Delete image.</source>
-				<target state="tanslated">Bild entfernen.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.addUserImage">
-				<source>Add a image</source>
-				<target state="tanslated">Bild hinzufügen</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.switchUserImage">
-				<source>Switch the image</source>
-				<target state="tanslated">Bild aktualisieren</target>
+				<source>Delete image</source>
+				<target state="translated">Bild entfernen</target>
 			</trans-unit>
 			<trans-unit id="editProfile.form.imageNote">
-				<source>Hint: The best side relation is 4:3 (height : width) </source>
-				<target state="tanslated">Hinweis: Das beste Seitenverhältnis ist 4:3 (Höhe: Breite)</target>
+				<source>Note: The best aspect ratio is 4:3 (height : width).</source>
+				<target state="translated">Hinweis: Das beste Seitenverhältnis ist 4:3 (Höhe : Breite).</target>
 			</trans-unit>
-			<trans-unit id="editProfile.form.yourImage">
-				<source>Image </source>
-				<target state="tanslated">Bild</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.userGroups">
-				<source>User grous</source>
-				<target state="tanslated">Gruppenzugehörigkeit</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.userAssignment">
-				<source>User group assignment</source>
-				<target state="tanslated">Gruppenzugehörigkeit</target>
-			</trans-unit>
-			<!-- &#128683; -->
-			<trans-unit id="editProfile.form.currentlyOffDuty">
-				<source>Currenty off duty</source>
-				<target state="tanslated">Derzeit nicht im Dienst</target>
-			</trans-unit>
-
-			<trans-unit id="editProfile.form.name">
-				<source>Name</source>
-				<target state="tanslated">Name</target>
+			<trans-unit id="editProfile.form.switchPortrait">
+				<source>Upload an image</source>
+				<target state="translated">Bild hochladen</target>
 			</trans-unit>
 			<trans-unit id="editProfile.form.privacyPolicies">
 				<source>Privacy policies</source>
-				<target state="tanslated">Richtlinien zum Datenschutz</target>
+				<target state="translated">Richtlinien zum Datenschutz</target>
 			</trans-unit>
-
-			<!-- edit profile - info -->
-			<trans-unit id="editProfile.form.info.savingSuccessful">
-				<source>The values are save successful. </source>
-				<target state="tanslated">Einstellungen erfolgreich abgespeichert.</target>
+			<trans-unit id="editProfile.form.allowDisplayPhone">
+				<source>I allow my phone number to be displayed in the internal area.</source>
+				<target state="translated">Ich erlaube, dass meine Telefonnummer im internen Bereich angezeigt wird.</target>
 			</trans-unit>
-
-			<!-- edit profile - errors -->
+			<trans-unit id="editProfile.form.allowDisplayEmail">
+				<source>I allow my email address to be displayed in the internal area.</source>
+				<target state="translated">Ich erlaube, dass meine E-Mail-Adresse im internen Bereich angezeigt wird.</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.allowDisplayImageInternal">
+				<source>I allow my image to be displayed in the internal area.</source>
+				<target state="translated">Ich erlaube, dass mein Bild im internen Bereich angezeigt wird.</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.submit">
+				<source>Save</source>
+				<target state="translated">Speichern</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.userAssignment">
+				<source>User group assignment</source>
+				<target state="translated">Gruppenzugehörigkeit</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.currentlyOffDuty">
+				<source>Currently off duty</source>
+				<target state="translated">Derzeit nicht im Dienst</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.userPictureTitle">
+				<source>No image selected.</source>
+				<target state="translated">Kein Bild ausgewählt.</target>
+			</trans-unit>
+			<trans-unit id="editProfile.form.userPictureAlt">
+				<source>No image selected.</source>
+				<target state="translated">Kein Bild ausgewählt.</target>
+			</trans-unit>
 			<trans-unit id="editProfile.form.error.notLogged">
-				<source>You are not logged.</source>
-				<target state="tanslated">Sie sind nicht eingeloggt.</target>
+				<source>You are not logged in.</source>
+				<target state="translated">Sie sind nicht eingeloggt.</target>
 			</trans-unit>
 			<trans-unit id="editProfile.form.error.onlyCurrentUserIsEditable">
-				<source>Only the current logged user is editable.</source>
-				<target state="tanslated">Sie können nur den Nutzer bearbeiten, der auch eingeloggt ist.</target>
+				<source>You can only edit your own profile.</source>
+				<target state="translated">Sie können nur Ihr eigenes Profil bearbeiten.</target>
 			</trans-unit>
-			<trans-unit id="editProfile.form.error.invalidNewsletterSetting">
-				<source>The newsletter setting is invalid.</source>
-				<target state="tanslated">Die Newsletter-Einstellung ist ungültig.</target>
+			<trans-unit id="editProfile.form.info.savingSuccessful">
+				<source>The settings have been saved.</source>
+				<target state="translated">Die Einstellungen wurden gespeichert.</target>
 			</trans-unit>
-			<trans-unit id="editProfile.form.error.uploadedImage.imageFormatNotSupported">
-				<source>The image format '%s' does not supported.</source>
-				<target state="tanslated">Das Bildformat '%s' wird nicht unterstützt.</target>
-			</trans-unit>
-			<trans-unit id="editProfile.form.error.uploadedImage.scriptsNotAllowed">
-				<source>The uploaded file does not allowed.</source>
-				<target state="tanslated">Die hochgeladene Datei ist nicht zulässig.</target>
-			</trans-unit>
-
-
-			<!-- list users -->
 			<trans-unit id="listAllUser.fastSearch.textfield">
-				<source>Fast search:</source>
-				<target state="tanslated">Schnellsuche:</target>
+				<source>Quick search:</source>
+				<target state="translated">Schnellsuche:</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.fastSearch.button">
 				<source>→</source>
-				<target state="tanslated">→</target>
+				<target state="translated">→</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.name">
 				<source>Name</source>
-				<target state="tanslated">Name</target>
+				<target state="translated">Name</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.email">
-				<source>E-Mail address</source>
-				<target state="tanslated">E-Mail Adresse</target>
+				<source>Email address</source>
+				<target state="translated">E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.telephone">
-				<source>Telephone</source>
-				<target state="tanslated">Telefonnummer</target>
+				<source>Phone number</source>
+				<target state="translated">Telefonnummer</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.noEmailAvailable">
-				<source>No email address available</source>
-				<target state="tanslated">Keine E-Mail Adresse hinterlegt</target>
-			</trans-unit>
-			<trans-unit id="listAllUser.noEmailPublic">
-				<source>No email address public</source>
-				<target state="tanslated">Keine E-Mail-Adresse veröffentlicht</target>
+				<source>No email address stored</source>
+				<target state="translated">Keine E-Mail-Adresse hinterlegt</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.emailNotPublic">
 				<source>Email address is not public</source>
-				<target state="tanslated">E-Mail-Adresse nicht veröffentlicht</target>
+				<target state="translated">E-Mail-Adresse nicht veröffentlicht</target>
 			</trans-unit>
-
 			<trans-unit id="listAllUser.phoneNumber">
 				<source>Phone number</source>
-				<target state="tanslated">Telefonnummer</target>
+				<target state="translated">Telefonnummer</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.nonePhoneNumber">
-				<source>No telephone number stored</source>
-				<target state="tanslated">Keine Telefonnummer hinterlegt</target>
-			</trans-unit>
-			<trans-unit id="listAllUser.noPhoneNumberPublic">
-				<source>No telephone number public</source>
-				<target state="tanslated">Keine Telefonnummer veröffentlicht</target>
+				<source>No phone number stored</source>
+				<target state="translated">Keine Telefonnummer hinterlegt</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.phoneNumberNotPublic">
-				<source>Telephone number is not public</source>
-				<target state="tanslated">Telefonnummer nicht veröffentlicht</target>
+				<source>Phone number is not public</source>
+				<target state="translated">Telefonnummer nicht veröffentlicht</target>
 			</trans-unit>
 			<trans-unit id="listAllUser.currentlyOffDuty">
 				<source>Currently off duty</source>
-				<target state="tanslated">Derzeit nicht im Dienst</target>
+				<target state="translated">Derzeit nicht im Dienst</target>
 			</trans-unit>
-
-			<!-- change email form -->
 			<trans-unit id="changeEmail.form.currentEmail">
 				<source>Current email address</source>
-				<target state="tanslated">Aktuelle E-Mail-Adresse</target>
+				<target state="translated">Aktuelle E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.newEmail">
-				<source>The new email address</source>
-				<target state="tanslated">Die neue E-Mail-Adresse</target>
+				<source>New email address</source>
+				<target state="translated">Neue E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.submitChange">
 				<source>Change</source>
-				<target state="tanslated">Ändern</target>
+				<target state="translated">Ändern</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.note.userEmailExists">
-				<source>⚠️ The email change process occurs in two steps: &lt;ol>
-    &lt;li>You will receive a confirmation email to the currently valid email address. This ensures that you have access to the current email inbox and prevents unauthorized persons from changing the email.&lt;/li>
-    &lt;li>By clicking the first confirmation link, you will receive an email with a confirmation link to the new email address. This ensures that you have access to the new email inbox and prevents you from possibly entering the wrong email address.&lt;/li>
-
-&lt;/ol>The email change is fully completed only after the second confirmation link.</source>
-				<target state="tanslated">⚠️ Der E-Mail-Wechsel erfolgt in zwei Schritten: &lt;ol>
-						&lt;li>Sie erhalten eine Bestätigungsmail an die aktuell gültige E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das aktuelle E-Mail-Postfach haben und verhindert den E-Mail-Wechsel durch nicht autorisierte Personen.&lt;/li>
-						&lt;li>Durch den ersten Bestätigungslink erhalten Sie eine E-Mail mit einem Bestätigungslink an die neue E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das neue E-Mail-Postfach haben und verhindert, dass Sie eventuell die falsche E-Mail-Adresse eingeben haben.&lt;/li>
-					&lt;/ol>Erst nach dem zweiten Bestätigungslink ist der E-Mail-Wechsel vollständig vollzogen.</target>
+				<source>⚠️ The email change takes place in two steps: &lt;ol&gt;&lt;li&gt;You will receive a confirmation email at your current email address. This ensures that you have access to the current mailbox and prevents unauthorized persons from changing the email address.&lt;/li&gt;&lt;li&gt;After clicking the first confirmation link, you will receive an email with a confirmation link at the new email address. This ensures that you have access to the new mailbox and prevents you from entering a wrong email address.&lt;/li&gt;&lt;/ol&gt;The email change is only complete after the second confirmation link.</source>
+				<target state="translated">⚠️ Der E-Mail-Wechsel erfolgt in zwei Schritten: &lt;ol&gt;&lt;li&gt;Sie erhalten eine Bestätigungsmail an die aktuell gültige E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das aktuelle E-Mail-Postfach haben, und verhindert den E-Mail-Wechsel durch nicht autorisierte Personen.&lt;/li&gt;&lt;li&gt;Durch den ersten Bestätigungslink erhalten Sie eine E-Mail mit einem Bestätigungslink an die neue E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das neue E-Mail-Postfach haben, und verhindert, dass Sie eventuell eine falsche E-Mail-Adresse eingegeben haben.&lt;/li&gt;&lt;/ol&gt;Erst nach dem zweiten Bestätigungslink ist der E-Mail-Wechsel vollständig abgeschlossen.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.note.noneUserEmailExists">
-				<source>⚠️ You will receive an email with a confirmation link at the new email address. This ensures that you have access to the new email inbox and prevents you from possibly entering the wrong email address. 
-				Only after following the confirmation link is the new email address registered.</source>
-				<target state="tanslated">⚠️ Sie erhalten eine E-Mail mit einem Bestätigungslink an die neue E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das neue E-Mail-Postfach haben und verhindert, dass Sie eventuell die falsche E-Mail-Adresse eingeben haben. 
-				Erst nach dem Ausführen des Bestätigungslink ist die neue E-Mail hinterlegt.</target>
-			</trans-unit>
-
-			<!-- change email form - errors -->
-			<trans-unit id="changeEmail.form.error.newEmailIsOldEmail">
-				<source>The new email address is equals to the current email address.</source>
-				<target state="tanslated">Die neue E-Mail-Adresse ist die gleiche, wie die aktuelle E-Mail-Adresse.</target>
+				<source>⚠️ You will receive an email with a confirmation link at the new email address. This ensures that you have access to the new mailbox and prevents you from entering a wrong email address. The new email address is only stored after you have followed the confirmation link.</source>
+				<target state="translated">⚠️ Sie erhalten eine E-Mail mit einem Bestätigungslink an die neue E-Mail-Adresse. Das stellt sicher, dass Sie Zugriff auf das neue E-Mail-Postfach haben, und verhindert, dass Sie eventuell eine falsche E-Mail-Adresse eingegeben haben. Erst nach dem Aufruf des Bestätigungslinks ist die neue E-Mail-Adresse hinterlegt.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.error.notLogged">
-				<source>You are not logged.</source>
-				<target state="tanslated">Sie sind nicht eingeloggt.</target>
+				<source>You are not logged in.</source>
+				<target state="translated">Sie sind nicht eingeloggt.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.error.newEmailEmpty">
-				<source>No new e-mail address was provided.</source>
-				<target state="tanslated">Es wurde keine neue E-Mail-Adresse angeben.</target>
+				<source>No new email address was entered.</source>
+				<target state="translated">Es wurde keine neue E-Mail-Adresse angegeben.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.error.newEmailInvalid">
-				<source>The new email addresse is invalid-</source>
-				<target state="tanslated">Die neue E-Mail-Adresse ist ungültig.</target>
+				<source>The new email address is invalid.</source>
+				<target state="translated">Die neue E-Mail-Adresse ist ungültig.</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.form.error.newEmailIsOldEmail">
+				<source>The new email address is the same as the current email address.</source>
+				<target state="translated">Die neue E-Mail-Adresse ist dieselbe wie die aktuelle E-Mail-Adresse.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.error.newEmailExists">
 				<source>The email address is already in use.</source>
-				<target state="tanslated">Die E-Mail-Adresse wird bereits verwendet.</target>
+				<target state="translated">Die E-Mail-Adresse wird bereits verwendet.</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.form.error.confirmEMailMailFailed">
+				<source>Sending the confirmation mail failed. Please contact the administration.</source>
+				<target state="translated">Der Versand der Bestätigungsmail ist fehlgeschlagen. Wenden Sie sich bitte an die Administration.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.form.info.confirmEMailMailSuccessful">
-				<source>The mail to confirm the new email address has been sent successfull.</source>
-				<target state="tanslated">Die Mail zur Bestätigung der neuen E-Mail-Adresse ist erfolgreich versendet worden.</target>
+				<source>The confirmation mail has been sent successfully.</source>
+				<target state="translated">Die Bestätigungsmail wurde erfolgreich versendet.</target>
 			</trans-unit>
-			<trans-unit id="changeEmail.form.info.confirmEMailMailFailed">
-				<source>Mail transmission to confirm the email address failed. Contact the administrator.</source>
-				<target state="tanslated">Die Mailübertragung zur Bestätigung der neuen E-Mail-Adresse ist fehlgeschlagen. Wenden Sie sich an den Administrator.</target>
-			</trans-unit>
-
-
-			<!-- change email confirmEmailChange mail -->
-			<trans-unit id="changeEmail.mail.confirmEmailChange.subject">
-				<source>Confirm the email change</source>
-				<target state="tanslated">Bestätigung des E-Mail-Adressen-Wechsels</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.salutation">
-				<source>Hello %s,</source>
-				<target state="tanslated">Guten Tag %s,</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.teaser">
-				<source>This e-mail is to confirm that you wish to change your e-mail address. The new e-mail address is: %s.</source>
-				<target state="tanslated">Diese E-Mail dient zur Bestätigung, dass Sie Ihre E-Mail-Adresse ändern wollen. Die neue E-Mail-Adresse lautet: %s.</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.teaser.dangerWarning">
-				<source>⚠️ If you are not currently making a change to your email address, this may indicate unauthorized external access. Please contact your administrator as soon as possible. ⚠️</source>
-				<target state="tanslated">⚠️ Wenn Sie gerade keine E-Mail-Adresse-Änderung durchführen, kann dies auf einen nicht autorisierten Fremdzugriff hindeuten. Wenden Sie sich schnellstmöglich an Ihren Administrator. ⚠️</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.beforeLink">
-				<source> To complete the confirmation, follow the link below:</source>
-				<target state="tanslated">Um die Bestätigung abzuschließen, führen Sie den folgenden Link aus: </target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.link">
-				<source>E-mail address change confirmation %s</source>
-				<target state="tanslated">Bestätigung des E-Mail-Adresse-Wechsels: %s</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirmEmailChange.afterLink">
-				<source>⚠️ After the successful confirmation, you will receive an email at your new email address to verify that you are the owner of the new email address.
-
-With kind regards
-
-your administrator
-				</source>
-				<target state="tanslated">⚠️ Nach der erfolgreichen Bestätigung erhalten Sie eine Mail an ihre neue E-Mail-Adresse um zu prüfen, ob Sie Inhaber der neuen E-Mail-Adresse sind. 
-
-
-Mit freundlichem Gruß
-
-Ihr Administrator
-				</target>
-			</trans-unit>
-
-			<!-- change email successful "form" -->
 			<trans-unit id="confirmEmailChange.successful.title">
-				<source>⚠️ The email address change has been successfully confirmed</source>
-				<target state="tanslated">⚠️ Der E-Mail-Adress-Wechsel wurde erfolgreich bestätigt</target>
+				<source>⚠️ The email address change has been confirmed successfully</source>
+				<target state="translated">⚠️ Der Wechsel der E-Mail-Adresse wurde erfolgreich bestätigt</target>
 			</trans-unit>
 			<trans-unit id="confirmEmailChange.successful.message">
-				<source>⚠️ You have now received an email at the new email address %s to confirm that you are the owner of the new email address.</source>
-				<target state="tanslated">⚠️ Sie haben nun eine E-Mail an die neue E-Mail-Adresse %s erhalten, um zu bestätigen, dass Sie Zugang zur neuen E-Mail-Adresse haben.</target>
+				<source>⚠️ You have now received an email at the new email address %s to confirm that you have access to the new email address.</source>
+				<target state="translated">⚠️ Sie haben nun eine E-Mail an die neue E-Mail-Adresse %s erhalten, um zu bestätigen, dass Sie Zugang zur neuen E-Mail-Adresse haben.</target>
 			</trans-unit>
-
-			<!-- change email unsuccessful "form" -->
 			<trans-unit id="confirmEmailChange.unsuccessful.title">
-				<source>The email address change was not successfully confirmed</source>
-				<target state="tanslated">Der E-Mail-Adress-Wechsel wurde nicht erfolgreich bestätigt</target>
+				<source>The email address change could not be confirmed</source>
+				<target state="translated">Der Wechsel der E-Mail-Adresse konnte nicht bestätigt werden</target>
 			</trans-unit>
 			<trans-unit id="confirmEmailChange.unsuccessful.error.tokenEmailCombinationNotFound">
-				<source>No e-mail exists for the token contained in the link. The link may already have been successfully confirmed or a new link has been requested.
-				</source>
-				<target state="tanslated">Zum dem im Link enthalten Token existiert keine E-Mail. Der Link wurde vielleicht bereits erfolgreich bestätigt oder ein neuer Link
-					ist bereits angefordert worden.
-				</target>
+				<source>No email address exists for the token contained in the link. The link may already have been confirmed successfully, or a new link has been requested.</source>
+				<target state="translated">Zu dem im Link enthaltenen Token existiert keine E-Mail-Adresse. Der Link wurde vielleicht bereits erfolgreich bestätigt oder es wurde inzwischen ein neuer Link angefordert.</target>
 			</trans-unit>
 			<trans-unit id="confirmEmailChange.unsuccessful.error.invalidLink">
 				<source>The confirmation link is invalid.</source>
-				<target state="tanslated">Der Bestätigungslink ist ungültig.</target>
+				<target state="translated">Der Bestätigungslink ist ungültig.</target>
 			</trans-unit>
-
-
-			<!-- change email confirm mail -->
-			<trans-unit id="changeEmail.mail.confirm.subject">
-				<source>Confirm the new email address</source>
-				<target state="tanslated">Bestätigung der neuen E-Mail-Adresse</target>
+			<trans-unit id="confirmEmailChange.unsuccessful.error.confirmEMailMailFailed">
+				<source>Sending the confirmation mail failed. Please contact the administration.</source>
+				<target state="translated">Der Versand der Bestätigungsmail ist fehlgeschlagen. Wenden Sie sich bitte an die Administration.</target>
 			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirm.salutation">
-				<source>Hello %s,</source>
-				<target state="tanslated">Guten Tag %s,</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirm.beforeLink">
-				<source>This email is to confirm that you want to change your email address and that you are the owner of this email address. 
-
-To complete the confirmation, please follow the link below:
-				</source>
-				<target state="tanslated">Diese E-Mail dient zur Bestätigung, dass Sie Ihre E-Mail-Adresse ändern wollen und Sie Zugang zu dieser E-Mail-Adresse haben.
-
-Um die Bestätigung abzuschließen, führen Sie den folgenden Link aus:
-				</target>
-			</trans-unit>
-
-			<trans-unit id="changeEmail.mail.confirm.link">
-				<source>E-mail address confirmation %s</source>
-				<target state="tanslated">Bestätigung der E-Mail-Adresse %s</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.mail.confirm.afterLink">
-				<source>After the successful confirmation you can use the new e-mail address to log in.
-
-With kind regards
-
-your administrator
-				</source>
-				<target state="tanslated">Nach der erfolgreichen Bestätigung können Sie die neue E-Mail-Adresse zum einloggen verwenden.
-
-Mit freundlichem Gruß
-
-Ihr Administrator
-				</target>
-			</trans-unit>
-
-
-
-			<!-- change email confirm mail - errors -->
-			<trans-unit id="changeEmail.error.tokenEmailCombinationNotFound">
-				<source>No email change could be found that matches this confirmation link.</source>
-				<target state="tanslated">Es konnte kein E-Mai-Änderung gefunden werden, der zu diesem Bestätigungslink passt.</target>
-			</trans-unit>
-			<trans-unit id="changeEmail.error.invalidLink">
-				<source>The confirmation link is invalid.</source>
-				<target state="tanslated">Der Bestätigungslink ist ungültig.</target>
-			</trans-unit>
-
-
-			<!-- change email successful "form" -->
 			<trans-unit id="changeEmail.successful.title">
-				<source>The e-mail address was successfully changed</source>
-				<target state="tanslated">Die E-Mail-Adresse wurde erfolgreich geändert</target>
+				<source>The email address has been changed successfully</source>
+				<target state="translated">Die E-Mail-Adresse wurde erfolgreich geändert</target>
 			</trans-unit>
-			<trans-unit id="changEmail.successful.message">
-				<source>The e-mail address was successfully changed to %s.</source>
-				<target state="tanslated">Die E-Mail-Adresse wurde erfolgreich auf %s geändert.</target>
+			<trans-unit id="changeEmail.successful.message">
+				<source>The email address has been changed successfully to %s.</source>
+				<target state="translated">Die E-Mail-Adresse wurde erfolgreich auf %s geändert.</target>
 			</trans-unit>
-
-			<!-- change email unsuccessful "form" -->
 			<trans-unit id="changeEmail.unsuccessful.title">
-				<source>The e-mail address was not successfully changed</source>
-				<target state="tanslated">Die E-Mail-Adresse wurde nicht erfolgreich geändert</target>
+				<source>The email address could not be changed</source>
+				<target state="translated">Die E-Mail-Adresse konnte nicht geändert werden</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.unsuccessful.error.tokenEmailCombinationNotFound">
-				<source>No e-mail exists for the token contained in the link. The link may already have been successfully confirmed or a new link has been requested.
-				</source>
-				<target state="tanslated">Zum dem im Link enthalten Token existiert keine E-Mail. Der Link wurde vielleicht bereits erfolgreich bestätigt oder ein neuer Link
-					ist bereits angefordert worden.
-				</target>
+				<source>No email address exists for the token contained in the link. The link may already have been confirmed successfully, or a new link has been requested.</source>
+				<target state="translated">Zu dem im Link enthaltenen Token existiert keine E-Mail-Adresse. Der Link wurde vielleicht bereits erfolgreich bestätigt oder es wurde inzwischen ein neuer Link angefordert.</target>
 			</trans-unit>
 			<trans-unit id="changeEmail.unsuccessful.error.invalidLink">
 				<source>The confirmation link is invalid.</source>
-				<target state="tanslated">Der Bestätigungslink ist ungültig.</target>
+				<target state="translated">Der Bestätigungslink ist ungültig.</target>
 			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.subject">
+				<source>Confirm the email address change</source>
+				<target state="translated">Bestätigung des Wechsels der E-Mail-Adresse</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.salutation">
+				<source>Hello %s,</source>
+				<target state="translated">Guten Tag %s,</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.teaser">
+				<source>This email is to confirm that you want to change your email address. The new email address is: %s.</source>
+				<target state="translated">Diese E-Mail dient zur Bestätigung, dass Sie Ihre E-Mail-Adresse ändern wollen. Die neue E-Mail-Adresse lautet: %s.</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.teaser.info">
+				<source>A change of the email address of your account to %s has been requested.</source>
+				<target state="translated">Für Ihr Konto wurde die Änderung der E-Mail-Adresse auf %s angefordert.</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.teaser.dangerWarning">
+				<source>⚠️ If you are not currently changing your email address, this may indicate unauthorized access by others. Please contact your administration as soon as possible. ⚠️</source>
+				<target state="translated">⚠️ Wenn Sie gerade nicht Ihre E-Mail-Adresse ändern, kann dies auf einen nicht autorisierten Fremdzugriff hindeuten. Wenden Sie sich bitte schnellstmöglich an Ihre Administration. ⚠️</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.beforeLink">
+				<source>To complete the confirmation, please follow the link below:</source>
+				<target state="translated">Um die Bestätigung abzuschließen, rufen Sie bitte den folgenden Link auf:</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.link">
+				<source>Confirm the email address change: %s</source>
+				<target state="translated">Bestätigung des Wechsels der E-Mail-Adresse: %s</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirmEmailChange.afterLink">
+				<source>⚠️ After the successful confirmation, you will receive an email at your new email address to verify that you have access to it.
 
-			<!-- change password form -->
+With kind regards
+
+your administration</source>
+				<target state="translated">⚠️ Nach der erfolgreichen Bestätigung erhalten Sie eine E-Mail an Ihre neue E-Mail-Adresse, um zu prüfen, ob Sie Zugang zur neuen E-Mail-Adresse haben.
+
+Mit freundlichen Grüßen
+
+Ihre Administration</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirm.subject">
+				<source>Confirm the new email address</source>
+				<target state="translated">Bestätigung der neuen E-Mail-Adresse</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirm.salutation">
+				<source>Hello %s,</source>
+				<target state="translated">Guten Tag %s,</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirm.beforeLink">
+				<source>This email is to confirm that you want to change your email address and that you have access to this email address.
+
+To complete the confirmation, please follow the link below:</source>
+				<target state="translated">Diese E-Mail dient zur Bestätigung, dass Sie Ihre E-Mail-Adresse ändern wollen und Sie Zugang zu dieser E-Mail-Adresse haben.
+
+Um die Bestätigung abzuschließen, rufen Sie bitte den folgenden Link auf:</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirm.link">
+				<source>Confirm the email address %s</source>
+				<target state="translated">Bestätigung der E-Mail-Adresse %s</target>
+			</trans-unit>
+			<trans-unit id="changeEmail.mail.confirm.afterLink">
+				<source>After the successful confirmation, you can use the new email address to log in.
+
+With kind regards
+
+your administration</source>
+				<target state="translated">Nach der erfolgreichen Bestätigung können Sie die neue E-Mail-Adresse zum Einloggen verwenden.
+
+Mit freundlichen Grüßen
+
+Ihre Administration</target>
+			</trans-unit>
 			<trans-unit id="changePassword.form.password">
 				<source>New password</source>
-				<target state="tanslated">Neues Passwort</target>
+				<target state="translated">Neues Passwort</target>
 			</trans-unit>
 			<trans-unit id="changePassword.form.confirmPassword">
-				<source>Repeat of the password</source>
-				<target state="tanslated">Wiederholung des Passwortes</target>
+				<source>Repeat the new password</source>
+				<target state="translated">Neues Passwort wiederholen</target>
 			</trans-unit>
 			<trans-unit id="changePassword.form.submitChange">
 				<source>Change</source>
-				<target state="tanslated">Ändern</target>
+				<target state="translated">Ändern</target>
 			</trans-unit>
 			<trans-unit id="changePassword.form.note">
-				<source>A password is valid if it is at least 8 characters long. It must contain upper and lower case letters, as well as numbers and special characters: !
-					# + - _ " / § $ %% &amp; ()[]{}</source>
-				<target state="tanslated">Ein Passwort ist gültig, wenn es mindestens 8 Zeichen lang ist. Es muss große und kleine Buchstaben enthalten, sowie Zahlen und
-					Sonderzeichen:: ! # + - _ " / § $ %% &amp; ()[]{}</target>
-			</trans-unit>
-
-			<trans-unit id="changePassword.form.error.newPasswordIsOldPassword">
-				<source>Your new password is the same as your old password. </source>
-				<target state="tanslated">Ihr neues Passwort ist das gleiche wie das alte Passwort.</target>
-			</trans-unit>
-			<trans-unit id="changePassword.form.error.confirmPasswordIsNotEquals">
-				<source>The repeated password is not identical with the new password. </source>
-				<target state="tanslated">Das wiederholte Passwort ist nicht identisch mit dem neuen Passwort. </target>
-			</trans-unit>
-			<trans-unit id="changePassword.form.error.passwordInvalid">
-				<source>The new password does not meet the security requirements: A password is valid if it is at least 8 characters long. It must contain upper and lower
-					case letters, numbers and special characters: ! # + - _ " / § $ %% &amp; ()[]{} </source>
-				<target state="tanslated">Das neue Passwort entspricht nicht den Sicherheitsvorgaben: Ein Passwort ist gültig, wenn es mindestens 8 Zeichen lang ist. Es muss
-					große und kleine Buchstaben enthalten, sowie Zahlen und Sonderzeichen: ! # + - _ " / § $ %% &amp; ()[]{} </target>
-			</trans-unit>
-			<trans-unit id="changePassword.form.info.passwordChangeSuccessful">
-				<source>The password change was successful. </source>
-				<target state="tanslated">Die Passwortänderung war erfolgreich. </target>
+				<source>A password is valid if it is at least 8 characters long. It must contain upper and lower case letters, digits and special characters: ! # + - _ " / § $ % &amp; ( ) [ ] { }</source>
+				<target state="translated">Ein Passwort ist gültig, wenn es mindestens 8 Zeichen lang ist. Es muss große und kleine Buchstaben, Ziffern und Sonderzeichen enthalten: ! # + - _ " / § $ % &amp; ( ) [ ] { }</target>
 			</trans-unit>
 			<trans-unit id="changePassword.form.error.notLogged">
-				<source>You are not logged.</source>
-				<target state="tanslated">Sie sind nicht eingeloggt.</target>
+				<source>You are not logged in.</source>
+				<target state="translated">Sie sind nicht eingeloggt.</target>
 			</trans-unit>
-
-			<trans-unit id="taskForceOverview.reason.currentlyOffDuty">
-				<source>Currently off duty</source>
-				<target state="tanslated">Derzeit nicht im Dienst</target>
+			<trans-unit id="changePassword.form.error.newPasswordIsOldPassword">
+				<source>Your new password is the same as your old password.</source>
+				<target state="translated">Ihr neues Passwort ist dasselbe wie das alte Passwort.</target>
 			</trans-unit>
-
+			<trans-unit id="changePassword.form.error.confirmPasswordIsNotEquals">
+				<source>The repeated password does not match the new password.</source>
+				<target state="translated">Das wiederholte Passwort stimmt nicht mit dem neuen Passwort überein.</target>
+			</trans-unit>
+			<trans-unit id="changePassword.form.error.passwordInvalid">
+				<source>The new password does not meet the security requirements: A password is valid if it is at least 8 characters long. It must contain upper and lower case letters, digits and special characters: ! # + - _ " / § $ % &amp; ( ) [ ] { }</source>
+				<target state="translated">Das neue Passwort entspricht nicht den Sicherheitsvorgaben: Ein Passwort ist gültig, wenn es mindestens 8 Zeichen lang ist. Es muss große und kleine Buchstaben, Ziffern und Sonderzeichen enthalten: ! # + - _ " / § $ % &amp; ( ) [ ] { }</target>
+			</trans-unit>
+			<trans-unit id="changePassword.form.info.passwordChangeSuccessful">
+				<source>The password has been changed successfully.</source>
+				<target state="translated">Das Passwort wurde erfolgreich geändert.</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

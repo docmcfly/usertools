@@ -1,31 +1,48 @@
 {
-	"name" : "cylancer/usertools",
-	"type" : "typo3-cms-extension",
-	"description" : "A tool box for a fe user managemnet.",
-	"license" : "GPL-2.0-or-later",
-	"require" : {
-		"typo3/cms-core" : "^13.4",
-		"bk2k/bootstrap-package" : ">14.0.1"
+	"name": "cylancer/usertools",
+	"type": "typo3-cms-extension",
+	"description": "User tools - A tool box for the self-service management of frontend users: logged-in frontend users maintain their own profile (phone number, portrait, privacy settings), change their password and change their email address with confirmation. A searchable user list respects the privacy settings of each user.",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": "^8.2",
+		"typo3/cms-core": "^14.3",
+		"typo3/cms-extbase": "^14.3",
+		"typo3/cms-fluid": "^14.3",
+		"typo3/cms-frontend": "^14.3",
+		"bk2k/bootstrap-package": "^16.0"
 	},
-	"autoload" : {
-		"psr-4" : {
-			"Cylancer\\Usertools\\" : "Classes/"
+	"autoload": {
+		"psr-4": {
+			"Cylancer\\Usertools\\": "Classes/"
 		}
 	},
-	"authors" : [{
-			"name" : "C. Gogolin",
-			"email" : "service@cylancer.net",
-			"role" : "developer",
-			"homepage" : "https://github.com/docmcfly/usertools"
+	"authors": [
+		{
+			"name": "C. Gogolin",
+			"email": "service@cylancer.net",
+			"role": "developer",
+			"homepage": "https://github.com/docmcfly/usertools"
 		}
 	],
-	"support" : {
-		"issues" : "https://github.com/docmcfly/usertools/issues",
-		"source" : "https://github.com/docmcfly/usertools"
+	"support": {
+		"issues": "https://github.com/docmcfly/usertools/issues",
+		"source": "https://github.com/docmcfly/usertools"
 	},
-	"extra" : {
-		"typo3/cms" : {
-			"extension-key" : "usertools"
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "usertools",
+			"version": "5.3.0",
+			"Package": {
+				"providesPackages": {}
+			}
 		}
-	}
+	},
+	"keywords": [
+		"TYPO3 CMS",
+		"frontend user",
+		"user profile",
+		"user list",
+		"change password",
+		"change email"
+	]
 }

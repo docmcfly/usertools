@@ -23,10 +23,15 @@ use TYPO3\CMS\Core\Resource\Enum\DuplicationBehavior;
 use TYPO3\CMS\Extbase\Validation\Validator\MimeTypeValidator;
 use TYPO3\CMS\Extbase\Mvc\Controller\FileUploadConfiguration;
 use TYPO3\CMS\Extbase\Mvc\Controller\Argument;
-use TYPO3\CMS\Core\Utility\StringUtility;
-use TYPO3\CMS\Extbase\Domain\Model\FileReference;
 
 /**
+ *
+ * This file is part of the "user tools" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
  */
 class ProfileController extends ActionController
@@ -144,7 +149,7 @@ class ProfileController extends ActionController
      * @param FrontendUser $frontendUser
      * @return ResponseInterface
      */
-    public function deletePortraitAction(): ?object
+    public function deletePortraitAction(): ResponseInterface
     {
         /** @var ValidationResults $validationResults **/
         $validationResults = $this->getValidationResults();
@@ -154,7 +159,7 @@ class ProfileController extends ActionController
                 $validationResults->addError('notLogged');
             }
             $frontendUser = $this->frontendUserService->getCurrentUser();
-            $portrait = $frontendUser->getPortrait();
+            $portrait = $frontendUser?->getPortrait();
             if (!$validationResults->hasErrors() && $portrait != null) {
 
                 $frontendUser->setPortrait(null);
@@ -183,37 +188,6 @@ class ProfileController extends ActionController
             $this->view->assign(ProfileController::CURRENT_USER, $frontendUser);
             $this->view->assign(ProfileController::VISIBLE_FE_GROUPS, GeneralUtility::intExplode(',', $this->settings['visibleFeGroups']));
             $this->view->assign(ProfileController::USER_CAN_CHANGE_IMAGE, $this->settings['userCanChangeImage'] ?? true);
-
-            // migration from usertools 3.x (for TYPO3 12) to 4.x (for TYPO3 13)
-            // Moves the first image to the portait, if the filename is equals with the username. 
-            if ($frontendUser->getImage()->count() > 0 && $frontendUser->getPortrait() == null) {
-                $firstFileReference = $frontendUser->getImage()->getArray()[0];
-                $orgFile = $firstFileReference->getOriginalResource()->getOriginalFile();
-                $extension = $orgFile->getExtension();
-                if (($frontendUser->getUsername() . '.' . $extension) == $orgFile->getName()) {
-
-                    // create a new portait file reference...    
-                    $newObject = [
-                        'uid_local' => $orgFile->getUid(),
-                        'uid_foreign' => StringUtility::getUniqueId('NEW'),
-                        'uid' => StringUtility::getUniqueId('NEW'),
-                        'crop' => null,
-                    ];
-
-                    $fileReference = $this->resourceFactory->createFileReferenceObject($newObject);
-                    $fileReferenceObject = GeneralUtility::makeInstance(FileReference::class);
-                    $fileReferenceObject->setOriginalResource($fileReference);
-
-                    $frontendUser->setPortrait($fileReferenceObject);
-
-                    // delete the first image... 
-                    $frontendUser->getImage()->detach($firstFileReference);
-
-                    $this->frontendUserRepository->update($frontendUser);
-                }
-
-            }
-
 
         } else {
             $validationResults->addError('notLogged');

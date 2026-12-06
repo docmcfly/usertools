@@ -7,12 +7,12 @@ use \TYPO3\CMS\Extbase\Domain\Model\FileReference;
 
 /**
  *
- * This file is part of the "User tools" Extension for TYPO3 CMS.
+ * This file is part of the "user tools" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
  */
 class FrontendUser extends AbstractEntity
@@ -22,9 +22,9 @@ class FrontendUser extends AbstractEntity
 
     protected bool $allowDisplayImageInternal = false;
 
-    protected bool $allowDisplayImagePublic = false;
-
     protected bool $currentlyOffDuty = false;
+
+    protected ?string $currentlyOffDutyUntil = null;
 
     protected ?string $newEmail = '';
 
@@ -32,16 +32,10 @@ class FrontendUser extends AbstractEntity
 
     protected ?string $confirmedNewEmail = '';
 
-    protected ?string $passwordToken = '';
-
     protected bool $allowDisplayPhone = false;
 
     /** @var ObjectStorage<FrontendUserGroup> */
     protected ObjectStorage $usergroup;
-
-    /** @deprecated 
-     * @var ObjectStorage<FileReference> */
-    protected ObjectStorage $image;
 
     protected ?FileReference $portrait = null;
 
@@ -64,13 +58,11 @@ class FrontendUser extends AbstractEntity
     public function __construct()
     {
         $this->usergroup = new ObjectStorage();
-        $this->image = new ObjectStorage();
     }
 
     public function initializeObject(): void
     {
         $this->usergroup = $this->usergroup ?? new ObjectStorage();
-        $this->image = $this->image ?? new ObjectStorage();
     }
 
     public function getAllowDisplayEmail(): bool
@@ -91,16 +83,6 @@ class FrontendUser extends AbstractEntity
     public function setAllowDisplayImageInternal(bool $allowDisplayImageInternal): void
     {
         $this->allowDisplayImageInternal = $allowDisplayImageInternal;
-    }
-
-    public function getAllowDisplayImagePublic(): bool
-    {
-        return $this->allowDisplayImagePublic;
-    }
-
-    public function setAllowDisplayImagePublic(bool $allowDisplayImagePublic): void
-    {
-        $this->allowDisplayImagePublic = $allowDisplayImagePublic;
     }
 
     public function getCurrentlyOffDuty(): bool
@@ -143,16 +125,6 @@ class FrontendUser extends AbstractEntity
         $this->confirmedNewEmail = $confirmedNewEmail;
     }
 
-    public function getPasswordToken(): ?string
-    {
-        return $this->passwordToken;
-    }
-
-    public function setPasswordToken(?string $passwordToken): void
-    {
-        $this->passwordToken = $passwordToken;
-    }
-
     public function getAllowDisplayPhone(): bool
     {
         return $this->allowDisplayPhone;
@@ -181,16 +153,6 @@ class FrontendUser extends AbstractEntity
     public function getUsergroup():ObjectStorage
     {
         return $this->usergroup;
-    }
-
-    public function setImage(ObjectStorage $image): void
-    {
-        $this->image = $image;
-    }
-
-    public function getImage(): ObjectStorage
-    {
-        return $this->image;
     }
 
     public function getUploadedPortrait(): ?FileReference
@@ -309,5 +271,18 @@ class FrontendUser extends AbstractEntity
             }
         }
         return $return;
+    }
+
+    /**
+     * Off duty: the flag is set and the "until" date is empty or not yet over.
+     */
+    public function isOffDuty(): bool
+    {
+        if (!$this->currentlyOffDuty) {
+            return false;
+        }
+        $until = (string)$this->currentlyOffDutyUntil;
+
+        return $until === '' || $until === '0000-00-00' || substr($until, 0, 10) >= date('Y-m-d');
     }
 }

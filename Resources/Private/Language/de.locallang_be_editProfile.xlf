@@ -1,43 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf" product-name="usertools">
+		<header/>
 		<body>
-
-
 			<trans-unit id="plugin.name">
-				<source>User profile prereferences</source>
-				<target state="tanslated">Nutzereinstellungen</target>
+				<source>User profile preferences</source>
+				<target state="translated">Profileinstellungen</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>With this plugin the user can set his user prereferences.</source>
-				<target state="tanslated">Mit dieser Erweiterung kann der Nutzer sein Bild und seine Einstellungen ändern.</target>
+				<source>With this plugin, users can change their image and their preferences.</source>
+				<target state="translated">Mit diesem Plugin können angemeldete Personen ihr Bild und ihre Einstellungen ändern.</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.title">
 				<source>Common settings</source>
-				<target state="tanslated">Einstellungen</target>
+				<target state="translated">Einstellungen</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.settings.visbleFeGroups">
-				<source>Visbible frontend user groups </source>
-				<target state="tanslated">Sichtbare Webnutzergruppen</target>
+				<source>Visible frontend user groups</source>
+				<target state="translated">Sichtbare Benutzergruppen</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.settings.userCanChangeImage">
-				<source>User can change the own image</source>
-				<target state="tanslated">Der Nutzer kann sein Bild selbst ändern</target>
+				<source>Users can change their own image</source>
+				<target state="translated">Das eigene Bild darf selbst geändert werden</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.userCanChangeImage.value.label">
-				<source>User can change the own image</source>
-				<target state="tanslated">Der Nutzer kann sein Bild selbst ändern</target>
+				<source>Users can change their own image</source>
+				<target state="translated">Das eigene Bild darf selbst geändert werden</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.settings.userImageFolder">
-				<source>Storage folder for the user image</source>
-				<target state="tanslated">Speicherort für die Nutzerbilder</target>
+				<source>Storage folder for the user images</source>
+				<target state="translated">Speicherort für die Bilder</target>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>

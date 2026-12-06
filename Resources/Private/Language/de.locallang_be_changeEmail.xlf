@@ -1,45 +1,43 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_changeEmail.xlf" product-name="usertools">
+		<header/>
 		<body>
 			<trans-unit id="plugin.name">
 				<source>Email address change form</source>
-				<target state="tanslated">Ändern der E-mail-Adresse</target>
+				<target state="translated">Ändern der E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>With this plugin the user can change his email address.</source>
-				<target state="tanslated">Mit dieser Erweiterung kann der Nutzer seine E-Mail-Adresse ändern.</target>
+				<source>With this plugin, users can change their email address.</source>
+				<target state="translated">Mit diesem Plugin können angemeldete Personen ihre E-Mail-Adresse ändern.</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.title">
 				<source>Settings</source>
-				<target state="tanslated">Einstellungen</target>
+				<target state="translated">Einstellungen</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.confirmEmailChangePage.label">
-				<source>E-Mail change confirm page</source>
-				<target state="tanslated">E-Mail-Wechsel-Bestätigungsseite</target>
+				<source>Confirmation page for the email change</source>
+				<target state="translated">Bestätigungsseite für den E-Mail-Wechsel</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.confirmNewEmailPage.label">
-				<source>New email confirm page</source>
-				<target state="tanslated">Neue E-Mail-Bestätigungsseite</target>
+				<source>Confirmation page for the new email address</source>
+				<target state="translated">Bestätigungsseite für die neue E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sender.label">
-				<source>Sender email address </source>
-				<target state="tanslated">Sender-E-Mail-Adresse der Bestätigungs-E-Mail</target>
+				<source>Sender email address</source>
+				<target state="translated">Absender-E-Mail-Adresse der Bestätigungsmail</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.senderName.label">
 				<source>Sender name</source>
-				<target state="tanslated">Sender-Name der Bestätigungs-E-Mail</target>
+				<target state="translated">Absendername der Bestätigungsmail</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sendChangeConfirmationLink2currentMail.label">
-				<source>Should the existing email only be informed, or should a change confirmation link be sent to it?</source>
-				<target state="tanslated">Soll die bestehende E-Mail nur informiert werden oder soll an diese ein Wechsel-Bestätigungslink gesandt werden?</target>
+				<source>Should the current email address only be informed, or should a change confirmation link be sent to it?</source>
+				<target state="translated">Soll die bestehende E-Mail-Adresse nur informiert werden oder soll an sie ein Bestätigungslink für den Wechsel gesendet werden?</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sendChangeConfirmationLink2currentMail.value.label">
 				<source>Send change confirmation link</source>
-				<target state="tanslated">Wechsel-Bestätigungslink versenden</target>
+				<target state="translated">Bestätigungslink für den Wechsel versenden</target>
 			</trans-unit>
 		</body>
 	</file>

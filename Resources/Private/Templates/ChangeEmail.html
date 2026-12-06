@@ -1,12 +1,4 @@
-<!DOCTYPE html PUBLIC "-//WC//DTD XHTML . Strict//EN" "http://www.w.org/TR/xhtml/DTD/xhtml-strict.dtd">
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"
-	xmlns="http://www.w.org//xhtml" xml:lang="en" lang="en">
-
-<head>
-	<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-</head>
-
-<body>
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
 	<f:layout name="Default" />
 	<f:section name="main">
 		<f:asset.css identifier="tx_usertools_custom.css"
@@ -67,7 +59,7 @@
 							</label>
 							<div class="input-group mb-3">
 								<f:form.textfield type="email" value="{email.email}"
-									class="form-control{f:if(condition: '{email.email} && {errors}',then: ' is-invalid')}{f:if(condition: '{email.email} && !{errors}',then: ' is-valid')}"
+									class="form-control{f:if(condition: '{email.email} && {validationResults.hasErrors}',then: ' is-invalid')}{f:if(condition: '{email.email} && !{validationResults.hasErrors}',then: ' is-valid')}"
 									id="email" property="email" additionalAttributes="{required:'required'}" />
 							</div>
 						</div>
@@ -87,6 +79,4 @@
 			</div>
 		</div>
 	</f:section>
-</body>
-
 </html>

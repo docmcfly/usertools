@@ -1,31 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf" product-name="usertools">
+		<header/>
 		<body>
-
 			<trans-unit id="plugin.name">
 				<source>User listing</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>This plugin lists the frontend users.</source>
+				<source>This plugin lists all user accounts of the website.</source>
 			</trans-unit>
-
+			<trans-unit id="flexforms_general.title">
+				<source>Common settings</source>
+			</trans-unit>
 			<trans-unit id="flexforms_general.settings.canViewPhoneNumbers">
 				<source>Can always view the phone numbers</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.canViewCurrentlyOffDuty">
-				<source>Can view the currenty off duty flag</source>
+				<source>Can view the "currently off duty" flag</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.visbleFeGroups">
-				<source>Visbible frontend user groups </source>
+				<source>Visible frontend user groups</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.alternativEmailLink">
-				<source>Alternative link if the user has not public his email address </source>
-			</trans-unit>
-
-			<trans-unit id="flexforms_general.title">
-				<source>Common settings</source>
+				<source>Alternative link if a user has not published their email address</source>
 			</trans-unit>
 		</body>
 	</file>

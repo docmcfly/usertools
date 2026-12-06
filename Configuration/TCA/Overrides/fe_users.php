@@ -2,13 +2,14 @@
 defined('TYPO3') || die('Access denied.');
 
 /**
+ *
  * This file is part of the "user tools" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net>
- * 
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 use \TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 $translationPath = 'LLL:EXT:usertools/Resources/Private/Language/locallang_db.xlf:tx_usertools_domain_model_frontendUser';
@@ -62,21 +63,6 @@ ExtensionManagementUtility::addTCAcolumns(
                 'default' => 0
             ]
         ],
-        'allow_display_image_public' => [
-            'exclude' => false,
-            'label' => "$translationPath.allow_display_image_public",
-            'config' => [
-                'readOnly' => true,
-                'type' => 'check',
-                'renderType' => 'checkboxToggle',
-                'items' => [
-                    [
-                        'label' => '',
-                    ]
-                ],
-                'default' => 0
-            ]
-        ],
         'currently_off_duty' => [
             'exclude' => false,
             'label' => "$translationPath.currently_off_duty",
@@ -100,7 +86,6 @@ ExtensionManagementUtility::addTCAcolumns(
                 'type' => 'datetime',
                 'format' => 'date',
                 'dbType' => 'date',
-                'readOnly' => true,
             ]
         ],
         'new_email' => [
@@ -133,16 +118,6 @@ ExtensionManagementUtility::addTCAcolumns(
                 'eval' => 'trim'
             ]
         ],
-        'password_token' => [
-            'exclude' => false,
-            'label' => "$translationPath.password_token",
-            'config' => [
-                'type' => 'input',
-                'size' => 30,
-                'eval' => 'trim',
-                'readOnly' => true,
-            ]
-        ],
         'portrait' => [
             'exclude' => false,
             'label' => "$translationPath.portrait",
@@ -162,6 +137,6 @@ ExtensionManagementUtility::addToAllTCAtypes(
     . 'tx_usertools_domain_model_frontendUser.tab.user_preferences,'
     . ' allow_display_email, allow_display_phone, allow_display_image_internal, '
     . 'new_email, confirmed_new_email, currently_off_duty, '
-    . 'currently_off_duty_from, currently_off_duty_until, portrait'
+    . 'currently_off_duty_until, portrait'
 );
 

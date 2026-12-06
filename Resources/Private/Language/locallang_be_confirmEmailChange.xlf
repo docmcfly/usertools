@@ -1,24 +1,22 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_confirmEmailChange.xlf" product-name="usertools">
+		<header/>
 		<body>
-
 			<trans-unit id="plugin.name">
 				<source>Confirm an email change</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>The user can confirm that they want to change the email.</source>
+				<source>Users confirm that they want to change their email address.</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.title">
 				<source>Settings</source>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.confirmNewEmailPage.label">
-				<source>New email confirm page</source>
+				<source>Confirmation page for the new email address</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sender.label">
-				<source>Sender email address </source>
+				<source>Sender email address</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.senderName.label">
 				<source>Sender name</source>

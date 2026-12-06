@@ -3,15 +3,12 @@
 	<sheets>
 		<sDEF>
 			<ROOT>
-				<TCEforms>
-					<sheetTitle>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.title
-					</sheetTitle>
-				</TCEforms>
+				<sheetTitle>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.title</sheetTitle>
 				<type>array</type>
 				<el>
 					<settings.canViewPhoneNumbers>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.canViewPhoneNumbers
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.canViewPhoneNumbers</label>
 						<config>
 							<type>select</type>
 							<renderType>selectSingle</renderType>
@@ -21,8 +18,8 @@
 						</config>
 					</settings.canViewPhoneNumbers>
 					<settings.canViewCurrentlyOffDuty>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.canViewCurrentlyOffDuty
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.canViewCurrentlyOffDuty</label>
 						<config>
 							<type>select</type>
 							<renderType>selectSingle</renderType>
@@ -31,8 +28,8 @@
 						</config>
 					</settings.canViewCurrentlyOffDuty>
 					<settings.visibleFeGroups>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.visbleFeGroups
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.visbleFeGroups</label>
 						<config>
 							<type>select</type>
 							<renderType>selectMultipleSideBySide</renderType>
@@ -41,8 +38,8 @@
 						</config>
 					</settings.visibleFeGroups>
 					<settings.alternativEmailLink>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.alternativEmailLink
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_listUsers.xlf:flexforms_general.settings.alternativEmailLink</label>
 						<config>
 							<type>input</type>
 							<renderType>inputLink</renderType>

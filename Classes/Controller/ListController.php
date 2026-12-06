@@ -8,12 +8,14 @@ use Cylancer\Usertools\Domain\Repository\FrontendUserRepository;
 use Cylancer\Usertools\Service\FrontendUserService;
 
 /**
+ *
  * This file is part of the "user tools" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 class ListController extends \TYPO3\CMS\Extbase\Mvc\Controller\ActionController
 {
@@ -41,8 +43,8 @@ class ListController extends \TYPO3\CMS\Extbase\Mvc\Controller\ActionController
         if ($this->frontendUserService->isLogged()) {
 
             $this->frontendUserRepository->setDefaultOrderings([
-                'last_name' => QueryInterface::ORDER_ASCENDING,
-                'first_name' => QueryInterface::ORDER_ASCENDING
+                'lastName' => QueryInterface::ORDER_ASCENDING,
+                'firstName' => QueryInterface::ORDER_ASCENDING
             ]);
 
             $this->view->assign(ListController::USERS, $this->frontendUserRepository->findAll());

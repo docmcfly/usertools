@@ -8,12 +8,13 @@ use TYPO3\CMS\Extbase\Utility\ExtensionUtility;
 defined('TYPO3') || die('Access denied.');
 
 /**
+ *
  * This file is part of the "user tools" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
  */
 
@@ -60,7 +61,7 @@ ExtensionUtility::configurePlugin(
     'Usertools',
     'ConfirmEmailChange',
     [
-        ChangeEmailController::class => 'confirmEmailChange, '
+        ChangeEmailController::class => 'confirmEmailChange'
     ],
     // non-cacheable actions
     [
@@ -74,7 +75,7 @@ ExtensionUtility::configurePlugin(
     'Usertools',
     'ConfirmNewEmail',
     [
-        ChangeEmailController::class => 'confirmNewEmail, '
+        ChangeEmailController::class => 'confirmNewEmail'
     ],
     // non-cacheable actions
     [
@@ -91,18 +92,19 @@ ExtensionUtility::configurePlugin(
     ],
     // non-cacheable actions
     [
-        ChangePasswordController::class => 'changePassword,doChangePassword'
+        ChangePasswordController::class => 'changePassword, doChangePassword'
     ],
     ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
 );
 
 
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['templateRootPaths']['cy_usertools_confirmemail'] = 'EXT:usertools/Resources/Private/Templates/ConfirmEmail/';
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['layoutRootPaths']['cy_usertools_confirmemail'] = 'EXT:usertools/Resources/Private/Layouts/ConfirmEmail/';
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['partialRootPaths']['cy_usertools_confirmemail'] = 'EXT:usertools/Resources/Private/Partials/ConfirmEmail/';
+// Numeric keys: the TemplatedEmailFactory fails with string keys if a site sets own e-mail paths
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['templateRootPaths'][1796327721] = 'EXT:usertools/Resources/Private/Templates/ConfirmEmail/';
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['layoutRootPaths'][1796327721] = 'EXT:usertools/Resources/Private/Layouts/ConfirmEmail/';
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['partialRootPaths'][1796327721] = 'EXT:usertools/Resources/Private/Partials/ConfirmEmail/';
 
 
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['templateRootPaths']['cy_usertools_confirmemailchange'] = 'EXT:usertools/Resources/Private/Templates/ConfirmEmailChange/';
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['layoutRootPaths']['cy_usertools_confirmemailchange'] = 'EXT:usertools/Resources/Private/Layouts/ConfirmEmailChange/';
-$GLOBALS['TYPO3_CONF_VARS']['MAIL']['partialRootPaths']['cy_usertools_confirmemailchange'] = 'EXT:usertools/Resources/Private/Partials/ConfirmEmailChange/';
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['templateRootPaths'][1796327722] = 'EXT:usertools/Resources/Private/Templates/ConfirmEmailChange/';
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['layoutRootPaths'][1796327722] = 'EXT:usertools/Resources/Private/Layouts/ConfirmEmailChange/';
+$GLOBALS['TYPO3_CONF_VARS']['MAIL']['partialRootPaths'][1796327722] = 'EXT:usertools/Resources/Private/Partials/ConfirmEmailChange/';
 

@@ -6,7 +6,7 @@
 <f:if condition="{sendConfirmLink}"><f:then>
 <f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirmEmailChange.teaser" arguments="{0:currentUser.newEmail}" />
 </f:then><f:else> 
-<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirmEmailChange.teaser" arguments="{0:currentUser.confirmedNewEmail}" />
+<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirmEmailChange.teaser.info" arguments="{0:currentUser.confirmedNewEmail}" />
 
 <f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirmEmailChange.teaser.dangerWarning" /></f:else>
 

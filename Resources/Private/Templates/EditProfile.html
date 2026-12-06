@@ -1,13 +1,4 @@
-<!DOCTYPE html PUBLIC "-//WC//DTD XHTML . Strict//EN" "http://www.w.org/TR/xhtml/DTD/xhtml-strict.dtd">
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"
-	xmlns="http://www.w.org//xhtml" xml:lang="en" lang="en">
-
-<head>
-	<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-</head>
-
-<body>
-	{namespace c=Cylancer\Usertools\ViewHelpers}
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:c="http://typo3.org/ns/Cylancer/Usertools/ViewHelpers" data-namespace-typo3-fluid="true">
 	<f:layout name="Default" />
 	<f:section name="main">
 		<f:asset.css identifier="tx_usertools_custom.css"
@@ -32,9 +23,7 @@
 				<div class="card-text">
 					<div class="form">
 						<h5>
-							<label>
-								<f:translate key="editProfile.form.name" />
-							</label>
+							<f:translate key="editProfile.form.name" />
 						</h5>
 						<p>{currentUser.name}</p>
 					</div>
@@ -46,7 +35,7 @@
 								<f:translate key="editProfile.form.phoneNumber" />
 							</label>
 						</h5>
-						<f:form.textfield property="telephone" class="form-control" value="{currentUser.telephone}" />
+						<f:form.textfield property="telephone" class="form-control" id="telephone" value="{currentUser.telephone}" />
 					</div>
 					<p></p>
 					<!-- User image  -->
@@ -76,9 +65,9 @@
 											alt="{f:translate(key:'editProfile.form.noneUserImage')}"
 											title="{f:translate(key:'editProfile.form.noneUserImage')}" maxWidth="150"
 											maxHeight="150" />
-										<label for="image">
+										<p>
 											<f:translate key="editProfile.form.noneUserImage" />
-										</label>
+										</p>
 									</f:else>
 								</f:if>
 								<f:if condition="{userCanChangeImage}">
@@ -101,29 +90,29 @@
 					</div>
 					<!-- Allow display phone number -->
 					<div class="form-check">
-						<f:form.checkbox property="allowDisplayPhone" class="form-check-input" value="1" />
+						<f:form.checkbox property="allowDisplayPhone" class="form-check-input" id="allowDisplayPhone" value="1" />
 						<label for="allowDisplayPhone">
 							<f:translate key="editProfile.form.allowDisplayPhone" />
 						</label>
 					</div>
 					<!-- Allow display email -->
 					<div class="form-check">
-						<f:form.checkbox property="allowDisplayEmail" class="form-check-input" value="1" />
+						<f:form.checkbox property="allowDisplayEmail" class="form-check-input" id="allowDisplayEmail" value="1" />
 						<label for="allowDisplayEmail">
 							<f:translate key="editProfile.form.allowDisplayEmail" />
 						</label>
 					</div>
 					<!-- Allow display image internal -->
 					<div class="form-check">
-						<f:form.checkbox property="allowDisplayImageInternal" class="form-check-input" value="1" />
-						<label for="allowDisplayEmail">
+						<f:form.checkbox property="allowDisplayImageInternal" class="form-check-input" id="allowDisplayImageInternal" value="1" />
+						<label for="allowDisplayImageInternal">
 							<f:translate key="editProfile.form.allowDisplayImageInternal" />
 						</label>
 					</div>
 				</div>
 				<div class="form mt-3">
 					<!-- SUBMIT BUTTON -->
-					<f:form.submit class="btn btn-primary btn-lg" disabled="{existsErrors}"
+					<f:form.submit class="btn btn-primary btn-lg"
 						value="{f:translate(key: 'editProfile.form.submit')}" />
 					<!-- SUBMIT BUTTON -->
 				</div>
@@ -141,7 +130,7 @@
 							<li class="userGroupTitle">{group.title}</li>
 						</f:if>
 					</f:for>
-					<f:if condition="{currentUser.currentlyOffDuty}">
+					<f:if condition="{currentUser.offDuty}">
 						<li class="text-primary">
 							<f:translate key="editProfile.form.currentlyOffDuty" />
 						</li>
@@ -157,6 +146,4 @@
 			</h4>
 		</div>
 	</f:section>
-</body>
-
 </html>

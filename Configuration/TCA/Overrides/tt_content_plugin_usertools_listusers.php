@@ -1,21 +1,19 @@
 <?php
 
-/*
- * This file is part of the TYPO3 CMS project. [...]
- */
 use TYPO3\CMS\Core\Schema\Struct\SelectItem;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
 defined('TYPO3') or die();
 
 /**
+ *
  * This file is part of the "user tools" Extension for TYPO3 CMS.
  *
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C. Gogolin <service@cylancer.net>
- * 
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 
  $plugin = 'listUsers';
@@ -38,9 +36,7 @@ ExtensionManagementUtility::addPlugin(
         $iconIdentifier,
         $extension,
         "{$translationPath}plugin.description",
-    ),
-    'CType',
-    $extension
+    )
 );
 
 ExtensionManagementUtility::addToAllTCAtypes(
@@ -50,8 +46,5 @@ ExtensionManagementUtility::addToAllTCAtypes(
     'after:palette:headers'
 );
 
-ExtensionManagementUtility::addPiFlexFormValue(
-    '*',
-    "FILE:EXT:{$extensionDir}/Configuration/Flexforms/{$plugin}.xml",
-    $signatur,
-);
+$GLOBALS['TCA']['tt_content']['types'][$signatur]['columnsOverrides']['pi_flexform']['config']['ds'] =
+    "FILE:EXT:{$extensionDir}/Configuration/Flexforms/{$plugin}.xml";

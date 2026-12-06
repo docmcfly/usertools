@@ -3,15 +3,12 @@
 	<sheets>
 		<sDEF>
 			<ROOT>
-				<TCEforms>
-					<sheetTitle>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.title
-					</sheetTitle>
-				</TCEforms>
+				<sheetTitle>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.title</sheetTitle>
 				<type>array</type>
 				<el>
 					<settings.visibleFeGroups>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.visbleFeGroups
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.visbleFeGroups</label>
 						<config>
 							<type>select</type>
 							<renderType>selectMultipleSideBySide</renderType>
@@ -20,14 +17,13 @@
 						</config>
 					</settings.visibleFeGroups>
 					<settings.userCanChangeImage>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.userCanChangeImage
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.userCanChangeImage</label>
 						<config>
 							<type>check</type>
 							<renderType>checkboxToggle</renderType>
-							<items >
-								<numIndex index="0">
-									<value index="1">1</value>
+							<items type="array">
+								<numIndex index="0" type="array">
 									<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.userCanChangeImage.value.label</label>
 								</numIndex> 
 							</items>
@@ -35,8 +31,8 @@
 						</config>
 					</settings.userCanChangeImage>
 					<settings.userImageFolder>
-						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.userImageFolder
-						</label>
+						<exclude>1</exclude>
+						<label>LLL:EXT:usertools/Resources/Private/Language/locallang_be_editProfile.xlf:flexforms_general.settings.userImageFolder</label>
 						<config>
 							<type>folder</type>
 							<hideDeleteIcons>true</hideDeleteIcons>
@@ -46,6 +42,8 @@
 							<size>1</size>
 						</config>
 					</settings.userImageFolder>
+					<!-- end of settings -->
+
 				</el>
 			</ROOT>
 		</sDEF>

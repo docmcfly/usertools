@@ -1,0 +1,16 @@
+categories:
+  usertools: ~
+
+settings:
+  usertools.view.templateRootPath:
+    default: ''
+    type: string
+    category: usertools
+  usertools.view.partialRootPath:
+    default: ''
+    type: string
+    category: usertools
+  usertools.view.layoutRootPath:
+    default: ''
+    type: string
+    category: usertools

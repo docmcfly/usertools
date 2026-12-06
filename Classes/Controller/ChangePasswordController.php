@@ -14,6 +14,13 @@ use Cylancer\Usertools\Service\FrontendUserService;
 
 /**
  *
+ * This file is part of the "user tools" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 class ChangePasswordController extends ActionController
 {
@@ -22,7 +29,7 @@ class ChangePasswordController extends ActionController
 
     private const PASSWORD_KEY = 'password';
 
-    private const PASSWORD_RULES = '^(?=(?:[^A-Z]*[A-Z]){1})(?=(?:[^0-9]*[0-9]){1})(?=(?:[^!#+-_"\/§$%&\()\[\]\{\}]*[!#+-_"\/§$%&\()\[\]\{\}]){1}).{8,}$';
+    private const PASSWORD_RULES = '^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!#+\-_"\/§$%&()\[\]{}]).{8,}$';
 
 
     private $_validationResults = null;
@@ -50,7 +57,7 @@ class ChangePasswordController extends ActionController
      * @param \Cylancer\Usertools\Domain\Model\Password $password
      * @return ResponseInterface
      */
-    public function changePasswordAction(Password $password = null): ResponseInterface
+    public function changePasswordAction(?Password $password = null): ResponseInterface
     {
         /** @var ValidationResults $validationResults **/
         $validationResults = $this->getValidationResults();
@@ -118,7 +125,7 @@ class ChangePasswordController extends ActionController
             $errors[] = 'confirmPasswordIsNotEquals';
         }
 
-        if (!preg_match('/' . ChangePasswordController::PASSWORD_RULES . '/', $password->getPassword())) {
+        if (!preg_match('/' . ChangePasswordController::PASSWORD_RULES . '/u', $password->getPassword())) {
             $errors[] = 'passwordInvalid';
         }
         return $errors;

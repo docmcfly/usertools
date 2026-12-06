@@ -4,7 +4,7 @@
 <f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirm.salutation" arguments="{0:currentUser.name}"/>
 		
 
-<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirm.beforeLink" arguments="{0:currentUser.newEmail}" />
+<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirm.beforeLink" arguments="{0:currentUser.confirmedNewEmail}" />
 
 <f:format.raw>
 <f:uri.action 
@@ -14,9 +14,9 @@
 				action="confirmNewEmail" 
 				pluginName="confirmNewEmail"
 				noCache="true"
-				arguments="{token:token, email:currentUser.newEmail}" /></f:format.raw>
+				arguments="{token:token, email:currentUser.confirmedNewEmail}" /></f:format.raw>
 
-<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirm.afterLink" arguments="{0:currentUser.newEmail}" />
+<f:translate key="LLL:EXT:usertools/Resources/Private/Language/locallang.xlf:changeEmail.mail.confirm.afterLink" arguments="{0:currentUser.confirmedNewEmail}" />
 
 </f:section>
 </html>

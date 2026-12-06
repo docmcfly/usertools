@@ -1,34 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_changeEmail.xlf" product-name="usertools">
+		<header/>
 		<body>
-
 			<trans-unit id="plugin.name">
 				<source>Email address change form</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>With this plugin the user can change his email address.</source>
+				<source>With this plugin, users can change their email address.</source>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.title">
 				<source>Settings</source>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.confirmEmailChangePage.label">
-				<source>E-Mail change confirm page</source>
+				<source>Confirmation page for the email change</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.confirmNewEmailPage.label">
-				<source>New email confirm page</source>
+				<source>Confirmation page for the new email address</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sender.label">
-				<source>Sender email address </source>
+				<source>Sender email address</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.senderName.label">
 				<source>Sender name</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sendChangeConfirmationLink2currentMail.label">
-				<source>Should the existing email only be informed, or should a change confirmation link be sent to it?</source>
+				<source>Should the current email address only be informed, or should a change confirmation link be sent to it?</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sendChangeConfirmationLink2currentMail.value.label">
 				<source>Send change confirmation link</source>

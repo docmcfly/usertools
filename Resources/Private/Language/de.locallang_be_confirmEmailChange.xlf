@@ -1,33 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2019-11-29T21:51:04Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_be_confirmEmailChange.xlf" product-name="usertools">
+		<header/>
 		<body>
 			<trans-unit id="plugin.name">
 				<source>Confirm an email change</source>
-				<target state="tanslated">Bestätigen eines E-Mail-Adressen-Wechsels</target>
+				<target state="translated">Bestätigen eines Wechsels der E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>The user can confirm that they want to change the email.</source>
-				<target state="tanslated">Der Nutzer kann bestätigen, dass er eine E-Mail-Wechsel durchführen möchte.</target>
+				<source>Users confirm that they want to change their email address.</source>
+				<target state="translated">Hier bestätigen Personen, dass sie ihre E-Mail-Adresse wechseln möchten.</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.title">
 				<source>Settings</source>
-				<target state="tanslated">Einstellungen</target>
+				<target state="translated">Einstellungen</target>
 			</trans-unit>
-
 			<trans-unit id="flexforms_general.confirmNewEmailPage.label">
-				<source>New email confirm page</source>
-				<target state="tanslated">Neue E-Mail-Bestätigungsseite</target>
+				<source>Confirmation page for the new email address</source>
+				<target state="translated">Bestätigungsseite für die neue E-Mail-Adresse</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.sender.label">
-				<source>Sender email address </source>
-				<target state="tanslated">Sender-E-Mail-Adresse der Bestätigungs-E-Mail</target>
+				<source>Sender email address</source>
+				<target state="translated">Absender-E-Mail-Adresse der Bestätigungsmail</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.senderName.label">
 				<source>Sender name</source>
-				<target state="tanslated">Sender-Name der Bestätigungs-E-Mail</target>
+				<target state="translated">Absendername der Bestätigungsmail</target>
 			</trans-unit>
 		</body>
 	</file>

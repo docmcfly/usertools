@@ -1,24 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-01-09T21:28:55Z" product-name="usertools">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:usertools/Resources/Private/Language/locallang_db.xlf" product-name="usertools">
+		<header/>
 		<body>
-
-			<!-- FRONTEND USER -->
 			<trans-unit id="tx_usertools_domain_model_frontendUser.tab.user_preferences">
 				<source>Private user preferences</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.allow_display_email">
-				<source>Allow Display Email</source>
-			</trans-unit>
-			<trans-unit id="tx_usertools_domain_model_frontendUser.allow_display_image_internal">
-				<source>Allow Display Image Internal</source>
-			</trans-unit>
-			<trans-unit id="tx_usertools_domain_model_frontendUser.allow_display_image_public">
-				<source>Allow Display Image Public</source>
+				<source>Allow display of the email address</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.allow_display_phone">
-				<source>Allow Display Phone</source>
+				<source>Allow display of the phone number</source>
+			</trans-unit>
+			<trans-unit id="tx_usertools_domain_model_frontendUser.allow_display_image_internal">
+				<source>Allow display of the image (internal)</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.currently_off_duty">
 				<source>Currently off duty</source>
@@ -27,23 +22,17 @@
 				<source>Currently off duty until</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.new_email">
-				<source>New Email</source>
+				<source>New email address</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.new_email_token">
-				<source>New Email Token</source>
+				<source>New email token</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.confirmed_new_email">
-				<source>Confirmed new email (for change)</source>
+				<source>Confirmed new email address (for the change)</source>
 			</trans-unit>
 			<trans-unit id="tx_usertools_domain_model_frontendUser.portrait">
-				<source>User prorait image</source>
+				<source>Portrait image</source>
 			</trans-unit>
-
-			<!-- frontend user extenstion tab -->
-			<trans-unit id="fe_users.tx_extbase_type.Tx_Usertools_User">
-				<source>User tools</source>
-			</trans-unit>
-
 		</body>
 	</file>
 </xliff>

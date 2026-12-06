@@ -4,6 +4,7 @@ namespace Cylancer\Usertools\Controller;
 use Psr\Http\Message\ResponseInterface;
 use Symfony\Component\Mime\Address;
 use TYPO3\CMS\Core\Mail\FluidEmail;
+use TYPO3\CMS\Core\Mail\TemplatedEmailFactory;
 use TYPO3\CMS\Core\Mail\MailerInterface;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 use TYPO3\CMS\Extbase\Mvc\Controller\ActionController;
@@ -17,6 +18,13 @@ use Cylancer\Usertools\Service\FrontendUserService;
 
 /**
  *
+ * This file is part of the "user tools" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
  */
 class ChangeEmailController extends ActionController
 {
@@ -26,7 +34,7 @@ class ChangeEmailController extends ActionController
 
     private const EMAIL_KEY = 'email';
 
-    private const SEND_CHANGE_CONFIRMATION_LINK_2_CUURENT_MAIL =  'sendChangeConfirmationLink2currentMail';
+    private const SEND_CHANGE_CONFIRMATION_LINK_2_CUURENT_MAIL = 'sendChangeConfirmationLink2currentMail';
 
     private const CURRENT_USER = 'currentUser';
     private const CONFIRM_EMAIL_CHANGE_PAGE = 'confirmEmailChangePage';
@@ -35,7 +43,9 @@ class ChangeEmailController extends ActionController
     private ?ValidationResults $_validationResults = null;
     public function __construct(
         private readonly FrontendUserRepository $frontendUserRepository,
-        private readonly FrontendUserService $frontendUserService
+        private readonly FrontendUserService $frontendUserService,
+        private readonly TemplatedEmailFactory $templatedEmailFactory,
+        private readonly MailerInterface $mailer
     ) {
     }
 
@@ -57,6 +67,7 @@ class ChangeEmailController extends ActionController
 
         $email = ($this->request->hasArgument(ChangeEmailController::EMAIL_KEY)) ? $this->request->getArgument(ChangeEmailController::EMAIL_KEY) : GeneralUtility::makeInstance(Email::class);
 
+        $user = null;
         if ($this->frontendUserService->isLogged()) {
             $user = $this->frontendUserService->getCurrentUser();
         } else {
@@ -84,7 +95,7 @@ class ChangeEmailController extends ActionController
                 $errors[] = 'newEmailInvalid';
             } elseif ($email->getEmail() === $user->getEmail()) {
                 $errors[] = 'newEmailIsOldEmail';
-            } elseif ($this->frontendUserRepository->count(['email' => $email->getEmail(), 'disable' => false]) > 0 ) {
+            } elseif ($this->frontendUserRepository->count(['email' => $email->getEmail(), 'disable' => false]) > 0) {
                 $errors[] = 'newEmailExists';
             }
         } else {
@@ -98,7 +109,7 @@ class ChangeEmailController extends ActionController
             if ($user->getEmail() == null || empty($user->getEmail())) {
 
                 $user->setNewEmail('');
-                $token = sha1(uniqid($email->getEmail()));
+                $token = $this->createToken();
                 $user->setNewEmailToken($token);
                 $user->setConfirmedNewEmail($email->getEmail());
                 $this->frontendUserRepository->update($user);
@@ -109,7 +120,7 @@ class ChangeEmailController extends ActionController
                 // user want to change the email
             } else {
                 $sendChangeConfirmationLink2currentMail = $this->settings['sendChangeConfirmationLink2currentMail'] == 1;
-                $token = sha1(uniqid($email->getEmail()));
+                $token = $this->createToken();
 
                 if ($sendChangeConfirmationLink2currentMail) {
 
@@ -117,15 +128,15 @@ class ChangeEmailController extends ActionController
                     $user->setNewEmailToken($token);
                     $user->setConfirmedNewEmail('');
                     $this->frontendUserRepository->update($user);
-                    
+
                     $this->sendConfirmEmailChange($user, $token, $validationResults);
                     if (!$validationResults->hasErrors()) {
                         $email = GeneralUtility::makeInstance(Email::class);
-                     }
-                 } else {
+                    }
+                } else {
 
                     $user->setNewEmail('');
-                    $token = sha1(uniqid($email->getEmail()));
+                    $token = $this->createToken();
                     $user->setNewEmailToken($token);
                     $user->setConfirmedNewEmail($email->getEmail());
                     $this->frontendUserRepository->update($user);
@@ -138,8 +149,8 @@ class ChangeEmailController extends ActionController
                     }
                 }
 
-     
-               
+
+
 
             }
         }
@@ -150,12 +161,16 @@ class ChangeEmailController extends ActionController
         ]);
     }
 
+    private function createToken(): string
+    {
+        return bin2hex(random_bytes(16));
+    }
+
     private function sendConfirmEmailChange(FrontendUser $user, ?string $token, ValidationResults $validationResults): void
     {
-        $fluidEmail = GeneralUtility::makeInstance(FluidEmail::class);
+        $fluidEmail = $this->templatedEmailFactory->createFromRequest($this->request);
         $fluidEmail
             ->setTemplate('ConfirmEmailChange')
-            ->setRequest($this->request)
             ->to(new Address($user->getEmail(), $user->getName()))
             ->from(new Address($this->settings['sender'], $this->settings['senderName']))
             ->subject(LocalizationUtility::translate('changeEmail.mail.confirmEmailChange.subject', 'Usertools'))
@@ -165,10 +180,9 @@ class ChangeEmailController extends ActionController
             ->assign(ChangeEmailController::CURRENT_USER, $user)
             ->assign(ChangeEmailController::CONFIRM_EMAIL_CHANGE_PAGE, $this->settings['confirmEmailChangePage']);
         try {
-            GeneralUtility::makeInstance(MailerInterface::class)->send($fluidEmail);
+            $this->mailer->send($fluidEmail);
             $validationResults->addInfo('confirmEMailMailSuccessful');
         } catch (\Exception $e) {
-            debug($e);
             $validationResults->addError('confirmEMailMailFailed');
         }
 
@@ -176,10 +190,9 @@ class ChangeEmailController extends ActionController
 
     private function sendConfirmMail(FrontendUser $user, string $token, ValidationResults $validationResults): void
     {
-        $fluidEmail = GeneralUtility::makeInstance(FluidEmail::class);
+        $fluidEmail = $this->templatedEmailFactory->createFromRequest($this->request);
         $fluidEmail
             ->setTemplate('ConfirmEmail')
-            ->setRequest($this->request)
             ->to(new Address($user->getConfirmedNewEmail(), $user->getName()))
             ->from(new Address($this->settings['sender'], $this->settings['senderName']))
             ->subject(LocalizationUtility::translate('changeEmail.mail.confirm.subject', 'Usertools'))
@@ -188,7 +201,7 @@ class ChangeEmailController extends ActionController
             ->assign(ChangeEmailController::CURRENT_USER, $user)
             ->assign(ChangeEmailController::CONFIRM_EMAIL_CHANGE_PAGE, $this->settings['confirmNewEmailPage']);
         try {
-            GeneralUtility::makeInstance(MailerInterface::class)->send($fluidEmail);
+            $this->mailer->send($fluidEmail);
             $validationResults->addInfo('confirmEMailMailSuccessful');
         } catch (\Exception $e) {
             $validationResults->addError('confirmEMailMailFailed');
@@ -207,12 +220,13 @@ class ChangeEmailController extends ActionController
             && $this->request->hasArgument(ChangeEmailController::EMAIL_KEY)
         ) {
 
-            $token = $this->request->getArgument(ChangeEmailController::TOKEN_KEY);
-            $email = $this->request->getArgument(ChangeEmailController::EMAIL_KEY);
+            $token = (string)$this->request->getArgument(ChangeEmailController::TOKEN_KEY);
+            $email = (string)$this->request->getArgument(ChangeEmailController::EMAIL_KEY);
 
             /** @var FrontendUser $user **/
             $user = null;
-            $users = $this->frontendUserRepository->findByNewEmailToken($token);
+            // An empty token or email would match every user without a pending email change.
+            $users = ($token === '' || $email === '') ? [] : $this->frontendUserRepository->findByNewEmailToken($token);
             if (count($users) > 0) {
                 foreach ($users as $u) {
                     if ($u->getNewEmail() === $email) {
@@ -227,7 +241,7 @@ class ChangeEmailController extends ActionController
 
             if (!$validationResults->hasErrors()) {
                 $user->setConfirmedNewEmail($email);
-                $token = sha1(uniqid($email));
+                $token = $this->createToken();
                 $user->setNewEmailToken($token);
                 $user->setNewEmail('');
                 $this->frontendUserRepository->update($user);
@@ -250,12 +264,13 @@ class ChangeEmailController extends ActionController
             && $this->request->hasArgument(ChangeEmailController::EMAIL_KEY)
         ) {
 
-            $token = $this->request->getArgument(ChangeEmailController::TOKEN_KEY);
-            $email = $this->request->getArgument(ChangeEmailController::EMAIL_KEY);
+            $token = (string)$this->request->getArgument(ChangeEmailController::TOKEN_KEY);
+            $email = (string)$this->request->getArgument(ChangeEmailController::EMAIL_KEY);
 
             /** @var FrontendUser $user **/
             $user = null;
-            $users = $this->frontendUserRepository->findByNewEmailToken($token);
+            // An empty token or email would match every user without a pending email change.
+            $users = ($token === '' || $email === '') ? [] : $this->frontendUserRepository->findByNewEmailToken($token);
             if (count($users) > 0) {
                 foreach ($users as $u) {
                     if ($u->getConfirmedNewEmail() === $email) {
